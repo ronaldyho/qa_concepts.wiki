@@ -48,9 +48,10 @@ Pairwise / OATs …
 # Negative Testing 
 Negative testing will be testing the system using negative data and showing how gracefully can it handle errors
 
-This definition goes in 3 parts.
+This definition goes in 3 parts.   
+
 | Description | Example |
-| --- | --- |
+| ------------- | ----------- |
 | Firstly, you have a system | A login screen with password input field |
 | Secondly, this system can only be interacted with in a certain way | The password input field can only accept any alphanumeric characters with a length of 4 to 10 |
 | Thirdly, we now interact it in a way that the system will deem unacceptable, and we observe if something bad will happen | I try to input "1@3" and/or "hippopotamus" |
