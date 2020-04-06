@@ -6,7 +6,7 @@ Basic Tools, that we won't go in depth here:
 - `iostat` / `vmstat`
 
 
-## Collectl 
+## Collectl / Colmux 
 
 This tool replaces all basic tools mentioned above 
 Here are how to get help :
@@ -68,3 +68,5 @@ $ collectl --procanalyze
 ```
 
 
+## Colmux 
+Helps you with executing collectl and viewing it across clusters 
