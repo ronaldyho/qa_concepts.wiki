@@ -34,16 +34,16 @@ Copy, edit or remove the files physically from Windows Explorer.
 
 ----
 
-# Setup SSH Keys (GIT)
+# Setup SSH Keys (GIT) 
 
 The setting up of SSH Keys for GIT, will be done on two different interfaces 
-- Terminal ( Windows: GIT BASH, Linux/Mac: iTerm )
-- GIT interface ( Web )
+- Terminal ( Windows: GIT BASH, Linux/Mac: iTerm ) 
+- GIT interface ( Web ) 
 
-## From TERMINAL:
+## From TERMINAL 
 ```sh
-### Go into the following folder:
-cd ~/.ssh
+### Go into the following folder: 
+$ cd ~/.ssh 
 ```
 
 If you do not have id_rsa & id_rsa.pub, its okay. They are (respectively) the Private and Public Key that you can use for your GIT SSH. 
