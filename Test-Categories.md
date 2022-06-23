@@ -8,9 +8,9 @@ Boundary Test cases are divided, namely, into two sections:
 
 ## Configuration Tests
 
-New Server/Client -vs- Configuration 
-
-
+Configuration Enabled
+Configuration Disabled 
+Configuration Not Applicable (i.e. older server/client) 
 
 
 ## Feature Interaction & Compatibility Tests 
