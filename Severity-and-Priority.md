@@ -1,6 +1,7 @@
 
 # Severity vs Priority
-**Priority** - level of (business) importance assigned to an item (e.g. defect).
+
+## **Priority** - level of (business) importance assigned to an item (e.g. defect).
 
 Priority Level: Critical (0), High (1) ... 
 
@@ -9,7 +10,7 @@ The higher the Priority (smaller the number), the more quickly the defect turnar
 Usually, an issue of Defect Priority 1 (or lower) will denote an immediate response by all affected teams. The higher a value assigned, the less "Priority" is given in fixing the issue. 
 
 
-**Severity** - degrees of impact that a defect has on the development or operation of a component or system. 
+## **Severity** - degrees of impact that a defect has on the development or operation of a component or system. 
 
 Severity Level: Critical, High, Medium, Low ... 
 
