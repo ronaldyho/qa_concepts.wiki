@@ -12,7 +12,7 @@ From MySQL Enterprise Monitor, you can see some basic stuff
 
 Query response time is how long it takes MySQL to execute a query 
 - A "QRTI" value of 0.00 is a sign that target query is problematic - this is considered "UNACCEPTABLE" and should be an immediate red flag 
-- 
+- This is controlled via a configuration `QRTi Threshold` (100 ms by default)
 
 
 # REFERENCE
